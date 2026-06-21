@@ -2,7 +2,7 @@ Python Practical Assignments
 
 Student Information
 
-Name: Arimiyawu Abdul-Ganiwu Wunitira
+Name: Alidu Gbepo Yussif
 
 Program: Information Technology
 
